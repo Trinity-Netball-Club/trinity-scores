@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T08:32:42.144Z",
+  "fetchedAt": "2026-12-02T09:22:44.221Z",
   "data": {
     "rounds": [
       {
@@ -150586,8 +150586,8 @@
           },
           {
             "id": 2881611,
-            "team1Score": 0,
-            "team2Score": 0,
+            "team1Score": 15,
+            "team2Score": 17,
             "hasPenalty": false,
             "team1PenaltyScore": null,
             "team2PenaltyScore": null,
@@ -150602,11 +150602,11 @@
             "breakDuration": 1,
             "mainBreakDuration": 3,
             "matchEnded": false,
-            "matchStatus": "STARTED",
-            "matchSubstatusRefId": 3,
-            "endTime": null,
-            "team1ResultId": null,
-            "team2ResultId": null,
+            "matchStatus": "ENDED",
+            "matchSubstatusRefId": 5,
+            "endTime": "2026-11-28T02:45:00.000Z",
+            "team1ResultId": 2,
+            "team2ResultId": 1,
             "roundId": 371650,
             "originalStartTime": null,
             "pauseStartTime": null,
@@ -154612,6 +154612,115 @@
         "isHidden": false
       },
       {
+        "id": 380761,
+        "name": "Grand Final",
+        "sequence": 102,
+        "competitionId": 5224,
+        "divisionId": 33359,
+        "matches": [
+          {
+            "id": 2881632,
+            "team1Score": 0,
+            "team2Score": 0,
+            "hasPenalty": false,
+            "team1PenaltyScore": null,
+            "team2PenaltyScore": null,
+            "venueCourtId": 2109,
+            "competitionId": 5224,
+            "divisionId": 33359,
+            "team1Id": 219151,
+            "team2Id": 219153,
+            "startTime": "2026-12-05T01:40:00.000Z",
+            "type": "FOUR_QUARTERS",
+            "matchDuration": 40,
+            "breakDuration": 1,
+            "mainBreakDuration": 3,
+            "matchEnded": false,
+            "matchStatus": null,
+            "matchSubstatusRefId": 1,
+            "endTime": null,
+            "team1ResultId": null,
+            "team2ResultId": null,
+            "roundId": 380761,
+            "originalStartTime": null,
+            "pauseStartTime": null,
+            "totalPausedMs": 0,
+            "livestreamURL": null,
+            "finalsAlias": "GF1",
+            "isResultsLocked": false,
+            "resultStatus": "FINAL",
+            "extraStartTime": null,
+            "extraStartTimes": null,
+            "extraTimeDuration": 10,
+            "extraTimeBreak": 0,
+            "extraTimeMainBreak": null,
+            "extraTimeType": "TWO_HALVES",
+            "isFinals": true,
+            "extraTimeFor": null,
+            "team1LineupConfirmed": false,
+            "team2LineupConfirmed": false,
+            "matchAction": null,
+            "competition": {
+              "id": 5224,
+              "uploadScores": false,
+              "extraTime": false,
+              "extraTimeFor": null,
+              "extraTimeType": null,
+              "extraTimeDuration": 0,
+              "extraTimeMainBreak": 0,
+              "extraTimeQuarterBreak": 0,
+              "additionalSettings": {
+                "ALLOWED_ADDITIONAL_TIME": false
+              }
+            },
+            "team1": {
+              "id": 219151,
+              "name": "Trinity 15U Lilac",
+              "alias": null,
+              "teamUniqueKey": "8a31d3d9-e92d-438a-a320-1a3c21655df8",
+              "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1780792433329%2F8b00be2af535276621455a2c2cb65db0?generation=1780792434144132&alt=media"
+            },
+            "team2": {
+              "id": 219153,
+              "name": "Park Orchards 15U Thunder",
+              "alias": null,
+              "teamUniqueKey": "5c2c701d-e617-45c1-b619-9f7f725ffc6a",
+              "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1780921377420%2F81a4e87cecd997b4c0f3627b5fca41a4?generation=1780921377900185&alt=media"
+            },
+            "venueCourt": {
+              "name": "Court 4",
+              "courtNumber": 4,
+              "lat": "-37.834985",
+              "lng": "145.256065",
+              "venue": {
+                "name": "Maroondah Nets",
+                "shortName": "MN",
+                "street1": "Heathmont Rd",
+                "suburb": "Heathmont",
+                "lat": "-37.8307592",
+                "lng": "145.245538",
+                "isEventSpecific": false
+              }
+            },
+            "round": {
+              "id": 380761,
+              "name": "Grand Final",
+              "sequence": 102,
+              "competitionId": 5224,
+              "divisionId": 33359
+            }
+          }
+        ],
+        "division": {
+          "name": "15&U Female (Males 13/U as at the first day of competition or season may participate) Section 2",
+          "positionTracking": null,
+          "recordGoalAttempts": null,
+          "gameTimeTracking": null,
+          "timeoutDetails": null
+        },
+        "isHidden": false
+      },
+      {
         "id": 371653,
         "name": "Grand Final",
         "sequence": 102,
@@ -154738,7 +154847,7 @@
             "competitionId": 5224,
             "divisionId": 33368,
             "team1Id": 219220,
-            "team2Id": 16598,
+            "team2Id": 219262,
             "startTime": "2026-12-05T01:40:00.000Z",
             "type": "FOUR_QUARTERS",
             "matchDuration": 40,
@@ -154790,11 +154899,11 @@
               "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1779336202114%2F5de7643b93624e9c628e86b068576630?generation=1779336202863352&alt=media"
             },
             "team2": {
-              "id": 16598,
-              "name": "WSF2",
+              "id": 219262,
+              "name": "BLNC 15U Green",
               "alias": null,
-              "teamUniqueKey": null,
-              "logoUrl": null
+              "teamUniqueKey": "f1d8c9ca-9b86-4cd8-8b50-f46069cad175",
+              "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1781085156521%2F3bb9eaf6f2e12e0810bab2a7adfa1339?generation=1781085156887476&alt=media"
             },
             "venueCourt": {
               "name": "Court 1",
@@ -155040,115 +155149,6 @@
         ],
         "division": {
           "name": "17&U Females Section 4",
-          "positionTracking": null,
-          "recordGoalAttempts": null,
-          "gameTimeTracking": null,
-          "timeoutDetails": null
-        },
-        "isHidden": false
-      },
-      {
-        "id": 380761,
-        "name": "Grand Final",
-        "sequence": 102,
-        "competitionId": 5224,
-        "divisionId": 33359,
-        "matches": [
-          {
-            "id": 2881632,
-            "team1Score": 0,
-            "team2Score": 0,
-            "hasPenalty": false,
-            "team1PenaltyScore": null,
-            "team2PenaltyScore": null,
-            "venueCourtId": 2107,
-            "competitionId": 5224,
-            "divisionId": 33359,
-            "team1Id": 219151,
-            "team2Id": 219153,
-            "startTime": "2026-12-05T02:50:00.000Z",
-            "type": "FOUR_QUARTERS",
-            "matchDuration": 40,
-            "breakDuration": 1,
-            "mainBreakDuration": 3,
-            "matchEnded": false,
-            "matchStatus": null,
-            "matchSubstatusRefId": 1,
-            "endTime": null,
-            "team1ResultId": null,
-            "team2ResultId": null,
-            "roundId": 380761,
-            "originalStartTime": null,
-            "pauseStartTime": null,
-            "totalPausedMs": 0,
-            "livestreamURL": null,
-            "finalsAlias": "GF1",
-            "isResultsLocked": false,
-            "resultStatus": "FINAL",
-            "extraStartTime": null,
-            "extraStartTimes": null,
-            "extraTimeDuration": 10,
-            "extraTimeBreak": 0,
-            "extraTimeMainBreak": null,
-            "extraTimeType": "TWO_HALVES",
-            "isFinals": true,
-            "extraTimeFor": null,
-            "team1LineupConfirmed": false,
-            "team2LineupConfirmed": false,
-            "matchAction": null,
-            "competition": {
-              "id": 5224,
-              "uploadScores": false,
-              "extraTime": false,
-              "extraTimeFor": null,
-              "extraTimeType": null,
-              "extraTimeDuration": 0,
-              "extraTimeMainBreak": 0,
-              "extraTimeQuarterBreak": 0,
-              "additionalSettings": {
-                "ALLOWED_ADDITIONAL_TIME": false
-              }
-            },
-            "team1": {
-              "id": 219151,
-              "name": "Trinity 15U Lilac",
-              "alias": null,
-              "teamUniqueKey": "8a31d3d9-e92d-438a-a320-1a3c21655df8",
-              "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1780792433329%2F8b00be2af535276621455a2c2cb65db0?generation=1780792434144132&alt=media"
-            },
-            "team2": {
-              "id": 219153,
-              "name": "Park Orchards 15U Thunder",
-              "alias": null,
-              "teamUniqueKey": "5c2c701d-e617-45c1-b619-9f7f725ffc6a",
-              "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1780921377420%2F81a4e87cecd997b4c0f3627b5fca41a4?generation=1780921377900185&alt=media"
-            },
-            "venueCourt": {
-              "name": "Court 2",
-              "courtNumber": 2,
-              "lat": "-37.834985",
-              "lng": "145.256065",
-              "venue": {
-                "name": "Maroondah Nets",
-                "shortName": "MN",
-                "street1": "Heathmont Rd",
-                "suburb": "Heathmont",
-                "lat": "-37.8307592",
-                "lng": "145.245538",
-                "isEventSpecific": false
-              }
-            },
-            "round": {
-              "id": 380761,
-              "name": "Grand Final",
-              "sequence": 102,
-              "competitionId": 5224,
-              "divisionId": 33359
-            }
-          }
-        ],
-        "division": {
-          "name": "15&U Female (Males 13/U as at the first day of competition or season may participate) Section 2",
           "positionTracking": null,
           "recordGoalAttempts": null,
           "gameTimeTracking": null,
