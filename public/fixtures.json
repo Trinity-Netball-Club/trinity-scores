@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T05:55:41.014Z",
+  "fetchedAt": "2026-12-05T08:31:03.778Z",
   "data": {
     "rounds": [
       {
@@ -153432,119 +153432,6 @@
         "isHidden": false
       },
       {
-        "id": 380747,
-        "name": "Grand Final",
-        "sequence": 102,
-        "competitionId": 5224,
-        "divisionId": 33356,
-        "matches": [
-          {
-            "id": 2881616,
-            "team1Score": 22,
-            "team2Score": 18,
-            "hasPenalty": false,
-            "team1PenaltyScore": null,
-            "team2PenaltyScore": null,
-            "venueCourtId": 2108,
-            "competitionId": 5224,
-            "divisionId": 33356,
-            "team1Id": 219169,
-            "team2Id": 219166,
-            "startTime": "2026-12-04T22:10:00.000Z",
-            "type": "FOUR_QUARTERS",
-            "matchDuration": 40,
-            "breakDuration": 1,
-            "mainBreakDuration": 3,
-            "matchEnded": false,
-            "matchStatus": "ENDED",
-            "matchSubstatusRefId": 5,
-            "endTime": "2026-12-04T22:55:17.000Z",
-            "team1ResultId": 1,
-            "team2ResultId": 2,
-            "roundId": 380747,
-            "originalStartTime": "2026-12-04T22:10:00.000Z",
-            "pauseStartTime": null,
-            "totalPausedMs": 0,
-            "livestreamURL": null,
-            "finalsAlias": "GF1",
-            "isResultsLocked": false,
-            "resultStatus": "FINAL",
-            "extraStartTime": null,
-            "extraStartTimes": null,
-            "extraTimeDuration": 10,
-            "extraTimeBreak": 0,
-            "extraTimeMainBreak": null,
-            "extraTimeType": "TWO_HALVES",
-            "isFinals": true,
-            "extraTimeFor": null,
-            "team1LineupConfirmed": true,
-            "team2LineupConfirmed": true,
-            "matchAction": {
-              "teamAwardsDue": [],
-              "mediaReportDue": [],
-              "votedAwardsDue": []
-            },
-            "competition": {
-              "id": 5224,
-              "uploadScores": false,
-              "extraTime": false,
-              "extraTimeFor": null,
-              "extraTimeType": null,
-              "extraTimeDuration": 0,
-              "extraTimeMainBreak": 0,
-              "extraTimeQuarterBreak": 0,
-              "additionalSettings": {
-                "ALLOWED_ADDITIONAL_TIME": false
-              }
-            },
-            "team1": {
-              "id": 219169,
-              "name": "Heathmont United 13U Orange",
-              "alias": null,
-              "teamUniqueKey": "ece76801-d962-4c96-9838-c9fa32542d4e",
-              "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1781142841084%2Fda415c67013b7a07c1cfb652f6109b43?generation=1781142841516888&alt=media"
-            },
-            "team2": {
-              "id": 219166,
-              "name": "Park Orchards 13U Storm",
-              "alias": null,
-              "teamUniqueKey": "1402f646-e067-446b-a6ed-ec723ad2d016",
-              "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1780920418893%2F836c38f338970521407e5f9b3e5b85f6?generation=1780920419369794&alt=media"
-            },
-            "venueCourt": {
-              "name": "Court 3",
-              "courtNumber": 3,
-              "lat": "-37.834985",
-              "lng": "145.256065",
-              "venue": {
-                "name": "Maroondah Nets",
-                "shortName": "MN",
-                "street1": "Heathmont Rd",
-                "suburb": "Heathmont",
-                "lat": "-37.8307592",
-                "lng": "145.245538",
-                "isEventSpecific": false
-              }
-            },
-            "round": {
-              "id": 380747,
-              "name": "Grand Final",
-              "sequence": 102,
-              "competitionId": 5224,
-              "divisionId": 33356
-            }
-          }
-        ],
-        "division": {
-          "name": "13&U Mixed (Females & Males) - no restrictions Section 6",
-          "positionTracking": null,
-          "recordGoalAttempts": null,
-          "gameTimeTracking": null,
-          "timeoutDetails": null
-        },
-        "isHidden": false
-      },
-      {
         "id": 380752,
         "name": "Grand Final",
         "sequence": 102,
@@ -153884,6 +153771,232 @@
         "isHidden": false
       },
       {
+        "id": 380747,
+        "name": "Grand Final",
+        "sequence": 102,
+        "competitionId": 5224,
+        "divisionId": 33356,
+        "matches": [
+          {
+            "id": 2881616,
+            "team1Score": 22,
+            "team2Score": 18,
+            "hasPenalty": false,
+            "team1PenaltyScore": null,
+            "team2PenaltyScore": null,
+            "venueCourtId": 2108,
+            "competitionId": 5224,
+            "divisionId": 33356,
+            "team1Id": 219169,
+            "team2Id": 219166,
+            "startTime": "2026-12-04T22:10:00.000Z",
+            "type": "FOUR_QUARTERS",
+            "matchDuration": 40,
+            "breakDuration": 1,
+            "mainBreakDuration": 3,
+            "matchEnded": false,
+            "matchStatus": "ENDED",
+            "matchSubstatusRefId": 5,
+            "endTime": "2026-12-04T22:55:17.000Z",
+            "team1ResultId": 1,
+            "team2ResultId": 2,
+            "roundId": 380747,
+            "originalStartTime": "2026-12-04T22:10:00.000Z",
+            "pauseStartTime": null,
+            "totalPausedMs": 0,
+            "livestreamURL": null,
+            "finalsAlias": "GF1",
+            "isResultsLocked": false,
+            "resultStatus": "FINAL",
+            "extraStartTime": null,
+            "extraStartTimes": null,
+            "extraTimeDuration": 10,
+            "extraTimeBreak": 0,
+            "extraTimeMainBreak": null,
+            "extraTimeType": "TWO_HALVES",
+            "isFinals": true,
+            "extraTimeFor": null,
+            "team1LineupConfirmed": true,
+            "team2LineupConfirmed": true,
+            "matchAction": {
+              "teamAwardsDue": [],
+              "mediaReportDue": [],
+              "votedAwardsDue": []
+            },
+            "competition": {
+              "id": 5224,
+              "uploadScores": false,
+              "extraTime": false,
+              "extraTimeFor": null,
+              "extraTimeType": null,
+              "extraTimeDuration": 0,
+              "extraTimeMainBreak": 0,
+              "extraTimeQuarterBreak": 0,
+              "additionalSettings": {
+                "ALLOWED_ADDITIONAL_TIME": false
+              }
+            },
+            "team1": {
+              "id": 219169,
+              "name": "Heathmont United 13U Orange",
+              "alias": null,
+              "teamUniqueKey": "ece76801-d962-4c96-9838-c9fa32542d4e",
+              "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1781142841084%2Fda415c67013b7a07c1cfb652f6109b43?generation=1781142841516888&alt=media"
+            },
+            "team2": {
+              "id": 219166,
+              "name": "Park Orchards 13U Storm",
+              "alias": null,
+              "teamUniqueKey": "1402f646-e067-446b-a6ed-ec723ad2d016",
+              "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1780920418893%2F836c38f338970521407e5f9b3e5b85f6?generation=1780920419369794&alt=media"
+            },
+            "venueCourt": {
+              "name": "Court 3",
+              "courtNumber": 3,
+              "lat": "-37.834985",
+              "lng": "145.256065",
+              "venue": {
+                "name": "Maroondah Nets",
+                "shortName": "MN",
+                "street1": "Heathmont Rd",
+                "suburb": "Heathmont",
+                "lat": "-37.8307592",
+                "lng": "145.245538",
+                "isEventSpecific": false
+              }
+            },
+            "round": {
+              "id": 380747,
+              "name": "Grand Final",
+              "sequence": 102,
+              "competitionId": 5224,
+              "divisionId": 33356
+            }
+          }
+        ],
+        "division": {
+          "name": "13&U Mixed (Females & Males) - no restrictions Section 6",
+          "positionTracking": null,
+          "recordGoalAttempts": null,
+          "gameTimeTracking": null,
+          "timeoutDetails": null
+        },
+        "isHidden": false
+      },
+      {
+        "id": 379359,
+        "name": "Grand Final",
+        "sequence": 102,
+        "competitionId": 5224,
+        "divisionId": 33347,
+        "matches": [
+          {
+            "id": 2876657,
+            "team1Score": 20,
+            "team2Score": 19,
+            "hasPenalty": false,
+            "team1PenaltyScore": null,
+            "team2PenaltyScore": null,
+            "venueCourtId": 2108,
+            "competitionId": 5224,
+            "divisionId": 33347,
+            "team1Id": 219214,
+            "team2Id": 219121,
+            "startTime": "2026-12-04T23:20:00.000Z",
+            "type": "FOUR_QUARTERS",
+            "matchDuration": 40,
+            "breakDuration": 1,
+            "mainBreakDuration": 3,
+            "matchEnded": false,
+            "matchStatus": "ENDED",
+            "matchSubstatusRefId": 5,
+            "endTime": "2026-12-05T00:05:22.000Z",
+            "team1ResultId": 1,
+            "team2ResultId": 2,
+            "roundId": 379359,
+            "originalStartTime": "2026-12-04T23:20:00.000Z",
+            "pauseStartTime": null,
+            "totalPausedMs": 0,
+            "livestreamURL": null,
+            "finalsAlias": "GF1",
+            "isResultsLocked": false,
+            "resultStatus": "FINAL",
+            "extraStartTime": null,
+            "extraStartTimes": null,
+            "extraTimeDuration": 10,
+            "extraTimeBreak": 0,
+            "extraTimeMainBreak": null,
+            "extraTimeType": "TWO_HALVES",
+            "isFinals": true,
+            "extraTimeFor": null,
+            "team1LineupConfirmed": true,
+            "team2LineupConfirmed": true,
+            "matchAction": {
+              "teamAwardsDue": [],
+              "mediaReportDue": [],
+              "votedAwardsDue": []
+            },
+            "competition": {
+              "id": 5224,
+              "uploadScores": false,
+              "extraTime": false,
+              "extraTimeFor": null,
+              "extraTimeType": null,
+              "extraTimeDuration": 0,
+              "extraTimeMainBreak": 0,
+              "extraTimeQuarterBreak": 0,
+              "additionalSettings": {
+                "ALLOWED_ADDITIONAL_TIME": false
+              }
+            },
+            "team1": {
+              "id": 219214,
+              "name": "HFNC Jets 13U Blue",
+              "alias": null,
+              "teamUniqueKey": "b1b67c96-6962-41a1-ac55-843a4b9a5e99",
+              "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1781427653362%2F7949189c3daec2b0423d6df23a2364f3?generation=1781427653910852&alt=media"
+            },
+            "team2": {
+              "id": 219121,
+              "name": "St James 13U Red",
+              "alias": null,
+              "teamUniqueKey": "955d1fea-6406-474e-a4c0-8d4c20b5c318",
+              "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1779667363790%2Fee237df380a92275e6787e109ee5f53e?generation=1779667364511403&alt=media"
+            },
+            "venueCourt": {
+              "name": "Court 3",
+              "courtNumber": 3,
+              "lat": "-37.834985",
+              "lng": "145.256065",
+              "venue": {
+                "name": "Maroondah Nets",
+                "shortName": "MN",
+                "street1": "Heathmont Rd",
+                "suburb": "Heathmont",
+                "lat": "-37.8307592",
+                "lng": "145.245538",
+                "isEventSpecific": false
+              }
+            },
+            "round": {
+              "id": 379359,
+              "name": "Grand Final",
+              "sequence": 102,
+              "competitionId": 5224,
+              "divisionId": 33347
+            }
+          }
+        ],
+        "division": {
+          "name": "13&U Mixed (Females & Males) - no restrictions Section 5",
+          "positionTracking": null,
+          "recordGoalAttempts": null,
+          "gameTimeTracking": null,
+          "timeoutDetails": null
+        },
+        "isHidden": false
+      },
+      {
         "id": 380753,
         "name": "Grand Final",
         "sequence": 102,
@@ -154102,232 +154215,6 @@
         ],
         "division": {
           "name": "13&U Mixed (Females & Males) - no restrictions Section 4",
-          "positionTracking": null,
-          "recordGoalAttempts": null,
-          "gameTimeTracking": null,
-          "timeoutDetails": null
-        },
-        "isHidden": false
-      },
-      {
-        "id": 379359,
-        "name": "Grand Final",
-        "sequence": 102,
-        "competitionId": 5224,
-        "divisionId": 33347,
-        "matches": [
-          {
-            "id": 2876657,
-            "team1Score": 20,
-            "team2Score": 19,
-            "hasPenalty": false,
-            "team1PenaltyScore": null,
-            "team2PenaltyScore": null,
-            "venueCourtId": 2108,
-            "competitionId": 5224,
-            "divisionId": 33347,
-            "team1Id": 219214,
-            "team2Id": 219121,
-            "startTime": "2026-12-04T23:20:00.000Z",
-            "type": "FOUR_QUARTERS",
-            "matchDuration": 40,
-            "breakDuration": 1,
-            "mainBreakDuration": 3,
-            "matchEnded": false,
-            "matchStatus": "ENDED",
-            "matchSubstatusRefId": 5,
-            "endTime": "2026-12-05T00:05:22.000Z",
-            "team1ResultId": 1,
-            "team2ResultId": 2,
-            "roundId": 379359,
-            "originalStartTime": "2026-12-04T23:20:00.000Z",
-            "pauseStartTime": null,
-            "totalPausedMs": 0,
-            "livestreamURL": null,
-            "finalsAlias": "GF1",
-            "isResultsLocked": false,
-            "resultStatus": "FINAL",
-            "extraStartTime": null,
-            "extraStartTimes": null,
-            "extraTimeDuration": 10,
-            "extraTimeBreak": 0,
-            "extraTimeMainBreak": null,
-            "extraTimeType": "TWO_HALVES",
-            "isFinals": true,
-            "extraTimeFor": null,
-            "team1LineupConfirmed": true,
-            "team2LineupConfirmed": true,
-            "matchAction": {
-              "teamAwardsDue": [],
-              "mediaReportDue": [],
-              "votedAwardsDue": []
-            },
-            "competition": {
-              "id": 5224,
-              "uploadScores": false,
-              "extraTime": false,
-              "extraTimeFor": null,
-              "extraTimeType": null,
-              "extraTimeDuration": 0,
-              "extraTimeMainBreak": 0,
-              "extraTimeQuarterBreak": 0,
-              "additionalSettings": {
-                "ALLOWED_ADDITIONAL_TIME": false
-              }
-            },
-            "team1": {
-              "id": 219214,
-              "name": "HFNC Jets 13U Blue",
-              "alias": null,
-              "teamUniqueKey": "b1b67c96-6962-41a1-ac55-843a4b9a5e99",
-              "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1781427653362%2F7949189c3daec2b0423d6df23a2364f3?generation=1781427653910852&alt=media"
-            },
-            "team2": {
-              "id": 219121,
-              "name": "St James 13U Red",
-              "alias": null,
-              "teamUniqueKey": "955d1fea-6406-474e-a4c0-8d4c20b5c318",
-              "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1779667363790%2Fee237df380a92275e6787e109ee5f53e?generation=1779667364511403&alt=media"
-            },
-            "venueCourt": {
-              "name": "Court 3",
-              "courtNumber": 3,
-              "lat": "-37.834985",
-              "lng": "145.256065",
-              "venue": {
-                "name": "Maroondah Nets",
-                "shortName": "MN",
-                "street1": "Heathmont Rd",
-                "suburb": "Heathmont",
-                "lat": "-37.8307592",
-                "lng": "145.245538",
-                "isEventSpecific": false
-              }
-            },
-            "round": {
-              "id": 379359,
-              "name": "Grand Final",
-              "sequence": 102,
-              "competitionId": 5224,
-              "divisionId": 33347
-            }
-          }
-        ],
-        "division": {
-          "name": "13&U Mixed (Females & Males) - no restrictions Section 5",
-          "positionTracking": null,
-          "recordGoalAttempts": null,
-          "gameTimeTracking": null,
-          "timeoutDetails": null
-        },
-        "isHidden": false
-      },
-      {
-        "id": 380743,
-        "name": "Grand Final",
-        "sequence": 102,
-        "competitionId": 5224,
-        "divisionId": 33348,
-        "matches": [
-          {
-            "id": 2881612,
-            "team1Score": 25,
-            "team2Score": 21,
-            "hasPenalty": false,
-            "team1PenaltyScore": null,
-            "team2PenaltyScore": null,
-            "venueCourtId": 2107,
-            "competitionId": 5224,
-            "divisionId": 33348,
-            "team1Id": 219123,
-            "team2Id": 219257,
-            "startTime": "2026-12-05T00:30:00.000Z",
-            "type": "FOUR_QUARTERS",
-            "matchDuration": 40,
-            "breakDuration": 1,
-            "mainBreakDuration": 3,
-            "matchEnded": false,
-            "matchStatus": "ENDED",
-            "matchSubstatusRefId": 5,
-            "endTime": "2026-12-05T01:15:12.000Z",
-            "team1ResultId": 1,
-            "team2ResultId": 2,
-            "roundId": 380743,
-            "originalStartTime": "2026-12-05T00:30:00.000Z",
-            "pauseStartTime": null,
-            "totalPausedMs": 0,
-            "livestreamURL": null,
-            "finalsAlias": "GF1",
-            "isResultsLocked": false,
-            "resultStatus": "FINAL",
-            "extraStartTime": null,
-            "extraStartTimes": null,
-            "extraTimeDuration": 10,
-            "extraTimeBreak": 0,
-            "extraTimeMainBreak": null,
-            "extraTimeType": "TWO_HALVES",
-            "isFinals": true,
-            "extraTimeFor": null,
-            "team1LineupConfirmed": true,
-            "team2LineupConfirmed": true,
-            "matchAction": {
-              "teamAwardsDue": [],
-              "mediaReportDue": [],
-              "votedAwardsDue": []
-            },
-            "competition": {
-              "id": 5224,
-              "uploadScores": false,
-              "extraTime": false,
-              "extraTimeFor": null,
-              "extraTimeType": null,
-              "extraTimeDuration": 0,
-              "extraTimeMainBreak": 0,
-              "extraTimeQuarterBreak": 0,
-              "additionalSettings": {
-                "ALLOWED_ADDITIONAL_TIME": false
-              }
-            },
-            "team1": {
-              "id": 219123,
-              "name": "Heathmont United 13U White",
-              "alias": null,
-              "teamUniqueKey": "90d0965d-6f1b-42d8-8d00-a3059fcdeeb5",
-              "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1781142786228%2F1a1a94b3506be93991ee866ab6663da7?generation=1781142786969759&alt=media"
-            },
-            "team2": {
-              "id": 219257,
-              "name": "St James 13U White",
-              "alias": null,
-              "teamUniqueKey": "4180fb5a-d56e-426f-ba4f-4e166f741488",
-              "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1779149622490%2F0af21e1cf85a33ebefc337a37287d909?generation=1779149623255462&alt=media"
-            },
-            "venueCourt": {
-              "name": "Court 2",
-              "courtNumber": 2,
-              "lat": "-37.834985",
-              "lng": "145.256065",
-              "venue": {
-                "name": "Maroondah Nets",
-                "shortName": "MN",
-                "street1": "Heathmont Rd",
-                "suburb": "Heathmont",
-                "lat": "-37.8307592",
-                "lng": "145.245538",
-                "isEventSpecific": false
-              }
-            },
-            "round": {
-              "id": 380743,
-              "name": "Grand Final",
-              "sequence": 102,
-              "competitionId": 5224,
-              "divisionId": 33348
-            }
-          }
-        ],
-        "division": {
-          "name": "13&U Mixed (Females & Males) - no restrictions Section 2",
           "positionTracking": null,
           "recordGoalAttempts": null,
           "gameTimeTracking": null,
@@ -154670,6 +154557,119 @@
         ],
         "division": {
           "name": "15&U Female (Males 13/U as at the first day of competition or season may participate) Section 6",
+          "positionTracking": null,
+          "recordGoalAttempts": null,
+          "gameTimeTracking": null,
+          "timeoutDetails": null
+        },
+        "isHidden": false
+      },
+      {
+        "id": 380743,
+        "name": "Grand Final",
+        "sequence": 102,
+        "competitionId": 5224,
+        "divisionId": 33348,
+        "matches": [
+          {
+            "id": 2881612,
+            "team1Score": 25,
+            "team2Score": 21,
+            "hasPenalty": false,
+            "team1PenaltyScore": null,
+            "team2PenaltyScore": null,
+            "venueCourtId": 2107,
+            "competitionId": 5224,
+            "divisionId": 33348,
+            "team1Id": 219123,
+            "team2Id": 219257,
+            "startTime": "2026-12-05T00:30:00.000Z",
+            "type": "FOUR_QUARTERS",
+            "matchDuration": 40,
+            "breakDuration": 1,
+            "mainBreakDuration": 3,
+            "matchEnded": false,
+            "matchStatus": "ENDED",
+            "matchSubstatusRefId": 5,
+            "endTime": "2026-12-05T01:15:12.000Z",
+            "team1ResultId": 1,
+            "team2ResultId": 2,
+            "roundId": 380743,
+            "originalStartTime": "2026-12-05T00:30:00.000Z",
+            "pauseStartTime": null,
+            "totalPausedMs": 0,
+            "livestreamURL": null,
+            "finalsAlias": "GF1",
+            "isResultsLocked": false,
+            "resultStatus": "FINAL",
+            "extraStartTime": null,
+            "extraStartTimes": null,
+            "extraTimeDuration": 10,
+            "extraTimeBreak": 0,
+            "extraTimeMainBreak": null,
+            "extraTimeType": "TWO_HALVES",
+            "isFinals": true,
+            "extraTimeFor": null,
+            "team1LineupConfirmed": true,
+            "team2LineupConfirmed": true,
+            "matchAction": {
+              "teamAwardsDue": [],
+              "mediaReportDue": [],
+              "votedAwardsDue": []
+            },
+            "competition": {
+              "id": 5224,
+              "uploadScores": false,
+              "extraTime": false,
+              "extraTimeFor": null,
+              "extraTimeType": null,
+              "extraTimeDuration": 0,
+              "extraTimeMainBreak": 0,
+              "extraTimeQuarterBreak": 0,
+              "additionalSettings": {
+                "ALLOWED_ADDITIONAL_TIME": false
+              }
+            },
+            "team1": {
+              "id": 219123,
+              "name": "Heathmont United 13U White",
+              "alias": null,
+              "teamUniqueKey": "90d0965d-6f1b-42d8-8d00-a3059fcdeeb5",
+              "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1781142786228%2F1a1a94b3506be93991ee866ab6663da7?generation=1781142786969759&alt=media"
+            },
+            "team2": {
+              "id": 219257,
+              "name": "St James 13U White",
+              "alias": null,
+              "teamUniqueKey": "4180fb5a-d56e-426f-ba4f-4e166f741488",
+              "logoUrl": "https://storage.googleapis.com/download/storage/v1/b/world-sport-action.appspot.com/o/%2Fteam%2Flogo%2Fundefined%2F1779149622490%2F0af21e1cf85a33ebefc337a37287d909?generation=1779149623255462&alt=media"
+            },
+            "venueCourt": {
+              "name": "Court 2",
+              "courtNumber": 2,
+              "lat": "-37.834985",
+              "lng": "145.256065",
+              "venue": {
+                "name": "Maroondah Nets",
+                "shortName": "MN",
+                "street1": "Heathmont Rd",
+                "suburb": "Heathmont",
+                "lat": "-37.8307592",
+                "lng": "145.245538",
+                "isEventSpecific": false
+              }
+            },
+            "round": {
+              "id": 380743,
+              "name": "Grand Final",
+              "sequence": 102,
+              "competitionId": 5224,
+              "divisionId": 33348
+            }
+          }
+        ],
+        "division": {
+          "name": "13&U Mixed (Females & Males) - no restrictions Section 2",
           "positionTracking": null,
           "recordGoalAttempts": null,
           "gameTimeTracking": null,
@@ -155837,11 +155837,11 @@
             "matchEnded": false,
             "matchStatus": "ENDED",
             "matchSubstatusRefId": 5,
-            "endTime": null,
-            "team1ResultId": null,
-            "team2ResultId": null,
+            "endTime": "2026-12-05T05:55:36.000Z",
+            "team1ResultId": 1,
+            "team2ResultId": 2,
             "roundId": 380754,
-            "originalStartTime": null,
+            "originalStartTime": "2026-12-05T05:10:00.000Z",
             "pauseStartTime": null,
             "totalPausedMs": 0,
             "livestreamURL": null,
@@ -155856,9 +155856,13 @@
             "extraTimeType": "TWO_HALVES",
             "isFinals": true,
             "extraTimeFor": null,
-            "team1LineupConfirmed": false,
+            "team1LineupConfirmed": true,
             "team2LineupConfirmed": true,
-            "matchAction": null,
+            "matchAction": {
+              "teamAwardsDue": [],
+              "mediaReportDue": [],
+              "votedAwardsDue": []
+            },
             "competition": {
               "id": 5224,
               "uploadScores": false,
@@ -155946,11 +155950,11 @@
             "matchEnded": false,
             "matchStatus": "ENDED",
             "matchSubstatusRefId": 5,
-            "endTime": null,
-            "team1ResultId": null,
-            "team2ResultId": null,
+            "endTime": "2026-12-05T05:55:19.000Z",
+            "team1ResultId": 1,
+            "team2ResultId": 2,
             "roundId": 380253,
-            "originalStartTime": null,
+            "originalStartTime": "2026-12-05T05:10:00.000Z",
             "pauseStartTime": null,
             "totalPausedMs": 0,
             "livestreamURL": null,
@@ -155967,7 +155971,11 @@
             "extraTimeFor": null,
             "team1LineupConfirmed": true,
             "team2LineupConfirmed": true,
-            "matchAction": null,
+            "matchAction": {
+              "teamAwardsDue": [],
+              "mediaReportDue": [],
+              "votedAwardsDue": []
+            },
             "competition": {
               "id": 5224,
               "uploadScores": false,
@@ -156055,11 +156063,11 @@
             "matchEnded": false,
             "matchStatus": "ENDED",
             "matchSubstatusRefId": 5,
-            "endTime": null,
-            "team1ResultId": null,
-            "team2ResultId": null,
+            "endTime": "2026-12-05T05:55:15.000Z",
+            "team1ResultId": 1,
+            "team2ResultId": 2,
             "roundId": 380254,
-            "originalStartTime": null,
+            "originalStartTime": "2026-12-05T05:10:00.000Z",
             "pauseStartTime": null,
             "totalPausedMs": 0,
             "livestreamURL": null,
@@ -156076,7 +156084,11 @@
             "extraTimeFor": null,
             "team1LineupConfirmed": true,
             "team2LineupConfirmed": true,
-            "matchAction": null,
+            "matchAction": {
+              "teamAwardsDue": [],
+              "mediaReportDue": [],
+              "votedAwardsDue": []
+            },
             "competition": {
               "id": 5224,
               "uploadScores": false,
@@ -156164,11 +156176,11 @@
             "matchEnded": false,
             "matchStatus": "ENDED",
             "matchSubstatusRefId": 5,
-            "endTime": null,
-            "team1ResultId": null,
-            "team2ResultId": null,
+            "endTime": "2026-12-05T05:55:27.000Z",
+            "team1ResultId": 2,
+            "team2ResultId": 1,
             "roundId": 380255,
-            "originalStartTime": null,
+            "originalStartTime": "2026-12-05T05:10:00.000Z",
             "pauseStartTime": null,
             "totalPausedMs": 0,
             "livestreamURL": null,
@@ -156185,7 +156197,11 @@
             "extraTimeFor": null,
             "team1LineupConfirmed": true,
             "team2LineupConfirmed": true,
-            "matchAction": null,
+            "matchAction": {
+              "teamAwardsDue": [],
+              "mediaReportDue": [],
+              "votedAwardsDue": []
+            },
             "competition": {
               "id": 5224,
               "uploadScores": false,
