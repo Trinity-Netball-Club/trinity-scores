@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T02:30:51.186Z",
+  "fetchedAt": "2026-12-05T02:50:46.985Z",
   "data": {
     "rounds": [
       {
@@ -155072,8 +155072,8 @@
             "breakDuration": 1,
             "mainBreakDuration": 3,
             "matchEnded": false,
-            "matchStatus": null,
-            "matchSubstatusRefId": 1,
+            "matchStatus": "STARTED",
+            "matchSubstatusRefId": 3,
             "endTime": null,
             "team1ResultId": null,
             "team2ResultId": null,
@@ -155165,7 +155165,7 @@
         "matches": [
           {
             "id": 2881613,
-            "team1Score": 0,
+            "team1Score": 1,
             "team2Score": 0,
             "hasPenalty": false,
             "team1PenaltyScore": null,
@@ -155181,8 +155181,8 @@
             "breakDuration": 1,
             "mainBreakDuration": 3,
             "matchEnded": false,
-            "matchStatus": null,
-            "matchSubstatusRefId": 1,
+            "matchStatus": "STARTED",
+            "matchSubstatusRefId": 3,
             "endTime": null,
             "team1ResultId": null,
             "team2ResultId": null,
