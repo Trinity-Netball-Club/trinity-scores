@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T02:50:46.985Z",
+  "fetchedAt": "2026-12-05T02:56:52.006Z",
   "data": {
     "rounds": [
       {
@@ -155056,8 +155056,8 @@
         "matches": [
           {
             "id": 2881630,
-            "team1Score": 0,
-            "team2Score": 0,
+            "team1Score": 3,
+            "team2Score": 2,
             "hasPenalty": false,
             "team1PenaltyScore": null,
             "team2PenaltyScore": null,
@@ -155165,8 +155165,8 @@
         "matches": [
           {
             "id": 2881613,
-            "team1Score": 1,
-            "team2Score": 0,
+            "team1Score": 6,
+            "team2Score": 4,
             "hasPenalty": false,
             "team1PenaltyScore": null,
             "team2PenaltyScore": null,
