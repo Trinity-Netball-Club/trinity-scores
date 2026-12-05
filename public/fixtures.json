@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T21:45:45.690Z",
+  "fetchedAt": "2026-12-05T01:01:36.955Z",
   "data": {
     "rounds": [
       {
@@ -153421,8 +153421,8 @@
         "matches": [
           {
             "id": 2881616,
-            "team1Score": 0,
-            "team2Score": 0,
+            "team1Score": 22,
+            "team2Score": 18,
             "hasPenalty": false,
             "team1PenaltyScore": null,
             "team2PenaltyScore": null,
@@ -153437,8 +153437,8 @@
             "breakDuration": 1,
             "mainBreakDuration": 3,
             "matchEnded": false,
-            "matchStatus": null,
-            "matchSubstatusRefId": 1,
+            "matchStatus": "ENDED",
+            "matchSubstatusRefId": 5,
             "endTime": null,
             "team1ResultId": null,
             "team2ResultId": null,
@@ -153530,8 +153530,8 @@
         "matches": [
           {
             "id": 2881621,
-            "team1Score": 0,
-            "team2Score": 0,
+            "team1Score": 20,
+            "team2Score": 13,
             "hasPenalty": false,
             "team1PenaltyScore": null,
             "team2PenaltyScore": null,
@@ -153546,8 +153546,8 @@
             "breakDuration": 1,
             "mainBreakDuration": 3,
             "matchEnded": false,
-            "matchStatus": null,
-            "matchSubstatusRefId": 1,
+            "matchStatus": "ENDED",
+            "matchSubstatusRefId": 5,
             "endTime": null,
             "team1ResultId": null,
             "team2ResultId": null,
@@ -153639,8 +153639,8 @@
         "matches": [
           {
             "id": 2881624,
-            "team1Score": 0,
-            "team2Score": 0,
+            "team1Score": 35,
+            "team2Score": 24,
             "hasPenalty": false,
             "team1PenaltyScore": null,
             "team2PenaltyScore": null,
@@ -153655,8 +153655,8 @@
             "breakDuration": 1,
             "mainBreakDuration": 3,
             "matchEnded": false,
-            "matchStatus": null,
-            "matchSubstatusRefId": 1,
+            "matchStatus": "ENDED",
+            "matchSubstatusRefId": 5,
             "endTime": null,
             "team1ResultId": null,
             "team2ResultId": null,
@@ -153748,8 +153748,8 @@
         "matches": [
           {
             "id": 2881626,
-            "team1Score": 0,
-            "team2Score": 0,
+            "team1Score": 28,
+            "team2Score": 19,
             "hasPenalty": false,
             "team1PenaltyScore": null,
             "team2PenaltyScore": null,
@@ -153764,8 +153764,8 @@
             "breakDuration": 1,
             "mainBreakDuration": 3,
             "matchEnded": false,
-            "matchStatus": null,
-            "matchSubstatusRefId": 1,
+            "matchStatus": "ENDED",
+            "matchSubstatusRefId": 5,
             "endTime": null,
             "team1ResultId": null,
             "team2ResultId": null,
@@ -153857,8 +153857,8 @@
         "matches": [
           {
             "id": 2881622,
-            "team1Score": 0,
-            "team2Score": 0,
+            "team1Score": 20,
+            "team2Score": 28,
             "hasPenalty": false,
             "team1PenaltyScore": null,
             "team2PenaltyScore": null,
@@ -153873,8 +153873,8 @@
             "breakDuration": 1,
             "mainBreakDuration": 3,
             "matchEnded": false,
-            "matchStatus": null,
-            "matchSubstatusRefId": 1,
+            "matchStatus": "ENDED",
+            "matchSubstatusRefId": 5,
             "endTime": null,
             "team1ResultId": null,
             "team2ResultId": null,
@@ -153966,8 +153966,8 @@
         "matches": [
           {
             "id": 2881634,
-            "team1Score": 0,
-            "team2Score": 0,
+            "team1Score": 32,
+            "team2Score": 25,
             "hasPenalty": false,
             "team1PenaltyScore": null,
             "team2PenaltyScore": null,
@@ -153982,8 +153982,8 @@
             "breakDuration": 1,
             "mainBreakDuration": 3,
             "matchEnded": false,
-            "matchStatus": null,
-            "matchSubstatusRefId": 1,
+            "matchStatus": "ENDED",
+            "matchSubstatusRefId": 5,
             "endTime": null,
             "team1ResultId": null,
             "team2ResultId": null,
@@ -154075,8 +154075,8 @@
         "matches": [
           {
             "id": 2876657,
-            "team1Score": 0,
-            "team2Score": 0,
+            "team1Score": 20,
+            "team2Score": 19,
             "hasPenalty": false,
             "team1PenaltyScore": null,
             "team2PenaltyScore": null,
@@ -154091,8 +154091,8 @@
             "breakDuration": 1,
             "mainBreakDuration": 3,
             "matchEnded": false,
-            "matchStatus": null,
-            "matchSubstatusRefId": 1,
+            "matchStatus": "ENDED",
+            "matchSubstatusRefId": 5,
             "endTime": null,
             "team1ResultId": null,
             "team2ResultId": null,
@@ -154184,8 +154184,8 @@
         "matches": [
           {
             "id": 2881612,
-            "team1Score": 0,
-            "team2Score": 0,
+            "team1Score": 17,
+            "team2Score": 15,
             "hasPenalty": false,
             "team1PenaltyScore": null,
             "team2PenaltyScore": null,
@@ -154200,8 +154200,8 @@
             "breakDuration": 1,
             "mainBreakDuration": 3,
             "matchEnded": false,
-            "matchStatus": null,
-            "matchSubstatusRefId": 1,
+            "matchStatus": "STARTED",
+            "matchSubstatusRefId": 3,
             "endTime": null,
             "team1ResultId": null,
             "team2ResultId": null,
@@ -154293,8 +154293,8 @@
         "matches": [
           {
             "id": 2881619,
-            "team1Score": 0,
-            "team2Score": 0,
+            "team1Score": 25,
+            "team2Score": 19,
             "hasPenalty": false,
             "team1PenaltyScore": null,
             "team2PenaltyScore": null,
@@ -154309,8 +154309,8 @@
             "breakDuration": 1,
             "mainBreakDuration": 3,
             "matchEnded": false,
-            "matchStatus": null,
-            "matchSubstatusRefId": 1,
+            "matchStatus": "STARTED",
+            "matchSubstatusRefId": 3,
             "endTime": null,
             "team1ResultId": null,
             "team2ResultId": null,
@@ -154402,8 +154402,8 @@
         "matches": [
           {
             "id": 2881625,
-            "team1Score": 0,
-            "team2Score": 0,
+            "team1Score": 6,
+            "team2Score": 13,
             "hasPenalty": false,
             "team1PenaltyScore": null,
             "team2PenaltyScore": null,
@@ -154418,8 +154418,8 @@
             "breakDuration": 1,
             "mainBreakDuration": 3,
             "matchEnded": false,
-            "matchStatus": null,
-            "matchSubstatusRefId": 1,
+            "matchStatus": "STARTED",
+            "matchSubstatusRefId": 3,
             "endTime": null,
             "team1ResultId": null,
             "team2ResultId": null,
@@ -154511,8 +154511,8 @@
         "matches": [
           {
             "id": 2881627,
-            "team1Score": 0,
-            "team2Score": 0,
+            "team1Score": 12,
+            "team2Score": 18,
             "hasPenalty": false,
             "team1PenaltyScore": null,
             "team2PenaltyScore": null,
@@ -154527,8 +154527,8 @@
             "breakDuration": 1,
             "mainBreakDuration": 3,
             "matchEnded": false,
-            "matchStatus": null,
-            "matchSubstatusRefId": 1,
+            "matchStatus": "STARTED",
+            "matchSubstatusRefId": 3,
             "endTime": null,
             "team1ResultId": null,
             "team2ResultId": null,
