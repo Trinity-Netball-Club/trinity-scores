@@ -681,7 +681,7 @@ const PROXY_URL = null;
 const FIXTURES_URL = 'https://trinity-scores.registrations-e60.workers.dev/fixtures.json';
 
 // ── SEASONS — the only settings to change between seasons ─────
-const OFF_SEASON = true;               // set to false when the new draw is out
+const OFF_SEASON = false;               // set to false when the new draw is out
 const NEW_SEASON = '2027 Autumn';
 const ARCHIVED_SEASONS = ['2026 Spring']; // newest first; add new ones at the front
 // Each archived season needs "Archived/<name> fixtures.json" and "Archived/<name> ladder.json"
@@ -1252,8 +1252,9 @@ async function showSeason(name){
 
   const path = type => archived
   ? encodeURI(`./Archived/${name} ${type}.json`)
-  : type === 'fixtures' ? FIXTURES_URL : `./${type}.json`;
+  : `./${type}.json`;
   const load = async type => {
+    if (!archived && type === 'fixtures') return loadScores();
     const res = await fetch(`${path(type)}?_=${Date.now()}`, { cache: 'no-store' });
     if (!res.ok) throw new Error(res.status);
     return res.json();
@@ -1279,12 +1280,32 @@ document.addEventListener('click', e => {
   if (e.target.closest('.tab[data-tab="today"]') && !OFF_SEASON && isArchiveView()) showSeason(NEW_SEASON);
 });
 
+// Full file (all clubs) is loaded at most hourly; live.json (Trinity only) every refresh.
+const LIVE_URL = FIXTURES_URL.replace('fixtures.json', 'live.json');
+let FULL = null, FULL_LOADED_MS = 0;
+async function getJson(url){
+  const res = await fetch(`${url}?_=${Date.now()}`, { cache: 'no-store' });
+  if (!res.ok) throw new Error(res.status);
+  return res.json();
+}
+async function loadScores(){
+  if (!FULL || Date.now() - FULL_LOADED_MS > 3600000){
+    FULL = await getJson(FIXTURES_URL);
+    FULL_LOADED_MS = Date.now();
+  }
+  const live = await getJson(LIVE_URL);
+  const latest = new Map();
+  for (const r of live.data.rounds || []) for (const m of r.matches || []) latest.set(m.id, m);
+  for (const r of FULL.data.rounds || []) r.matches = (r.matches || []).map(m => latest.get(m.id) || m);
+  return { fetchedAt: live.fetchedAt, data: FULL.data };
+}
+
 // ── Fetch ─────────────────────────────────────────────────────
 async function fetchAll() {
   try {
     const bust = Date.now();
     const [fixtures, ladder] = await Promise.all([
-      fetch(`${FIXTURES_URL}?_=${bust}`, { cache: 'no-store' }).then(r => r.json()),
+      loadScores(),
       fetch(`./ladder.json?_=${bust}`, { cache: 'no-store' }).then(r => r.json())
     ]);
   
@@ -1394,11 +1415,9 @@ async function softRefresh(){
   if (softRefreshBusy || isArchiveView()) return;
   softRefreshBusy = true;
   try {
-    const res = await fetch(`${FIXTURES_URL}?_=${Date.now()}`, { cache: 'no-store' });
-    if (!res.ok) throw new Error(res.status);
-    const raw = await res.text();
+    const fixtures = await loadScores();
     if (isArchiveView()) return; // season changed while fetching
-    const fixtures = JSON.parse(raw);
+    const raw = JSON.stringify(fixtures.data);
     const fetchedMs = fixtures.fetchedAt ? new Date(fixtures.fetchedAt).getTime() : Date.now();
     // New if the file's fetchedAt moved on, OR the contents changed (scores can
     // be updated without fetchedAt moving). Same data -> keep the old anchor so
