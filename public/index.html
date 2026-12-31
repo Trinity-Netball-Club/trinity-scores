@@ -1394,7 +1394,7 @@ async function softRefresh(){
   if (softRefreshBusy || isArchiveView()) return;
   softRefreshBusy = true;
   try {
-    const res = await fetch(`./fixtures.json?_=${Date.now()}`, { cache: 'no-store' });
+    const res = await fetch(`${FIXTURES_URL}?_=${Date.now()}`, { cache: 'no-store' });
     if (!res.ok) throw new Error(res.status);
     const raw = await res.text();
     if (isArchiveView()) return; // season changed while fetching
