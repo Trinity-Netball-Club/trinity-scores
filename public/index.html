@@ -678,6 +678,7 @@ div#today-empty {display: none;}
 // ══════════════════════════════════════════════════════════════
 const USE_STATIC_FILES = true;
 const PROXY_URL = null;
+const FIXTURES_URL = 'https://trinity-scores.registrations-e60.workers.dev/fixtures.json';
 
 // ── SEASONS — the only settings to change between seasons ─────
 const OFF_SEASON = true;               // set to false when the new draw is out
@@ -1249,7 +1250,9 @@ async function showSeason(name){
   note(`Loading ${name}…`);
   document.getElementById('sched-count').textContent = '';
 
-  const path = type => encodeURI(archived ? `./Archived/${name} ${type}.json` : `./${type}.json`);
+  const path = type => archived
+  ? encodeURI(`./Archived/${name} ${type}.json`)
+  : type === 'fixtures' ? FIXTURES_URL : `./${type}.json`;
   const load = async type => {
     const res = await fetch(`${path(type)}?_=${Date.now()}`, { cache: 'no-store' });
     if (!res.ok) throw new Error(res.status);
@@ -1281,7 +1284,7 @@ async function fetchAll() {
   try {
     const bust = Date.now();
     const [fixtures, ladder] = await Promise.all([
-      fetch(`./fixtures.json?_=${bust}`, { cache: 'no-store' }).then(r => r.json()),
+      fetch(`${FIXTURES_URL}?_=${bust}`, { cache: 'no-store' }).then(r => r.json()),
       fetch(`./ladder.json?_=${bust}`, { cache: 'no-store' }).then(r => r.json())
     ]);
   
